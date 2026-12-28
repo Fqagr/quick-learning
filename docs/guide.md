@@ -38,11 +38,11 @@
 
 ## 大模型在每一轮的工作
 
-每周第一次对话，把[本周的六行安排](../README.md)贴进去。保留一张领域图，在同一周里持续修改。
+每周第一次对话，从[路线总览](../README.md)打开对应的 Week 页面，把六行清单贴进对话。每次学习结束后，在同一页的「学习笔记」中续写。周末把分散的概念连成一张图，保留自己的判断和未解决的问题。
 
 > **周初建图**　我有 6 天，每天 3–5 小时，目标是读懂领域全貌并为后续选项目做准备。请先查一份代表课程或综述、一个主流开源项目和近期会议目录，交叉检查我这周的清单。按研究对象分出主干、替代路线、前沿分支。指出遗漏和重复。画出技术关系，分清上下游和互相竞争的方法。每个新术语首次出现时写出英文、中文和一句话功能。标明原文链接和不确定处。
 
-> **逐日展开**　今天只讲 W__ 的 D__。从一个真实场景进入，每次讲一组有联系的概念。按问题、直觉、最小例子、主流技术、代价、失败情形展开。每讲完一组让我复述，等我回答。细节只追到我能理解系统接口和技术取舍。最后把今天的新内容放回总图。
+> **逐日展开**　今天只讲 Week __ 的 D__。从一个真实场景进入，每次讲一组有联系的概念。按问题、直觉、最小例子、主流技术、代价、失败情形展开。每讲完一组让我复述，等我回答。细节只追到我能理解系统接口和技术取舍。最后把今天的新内容放回总图。
 
 > **读项目和论文**　请根据我给的原始链接，选仓库首页的一个示例和论文里一张关键图。把输入、模块、输出和指标对应起来，区分论文证据、项目自述和你的推测。为初学者指出两个值得打开的实际文件或文档，并核实路径。不替我写完整实现。
 
@@ -52,7 +52,7 @@
 
 ## 从学习记录里选项目
 
-每周从 GitHub、比赛或实验室中轮换选一个场景，填下面五行。W17 从这些记录里各留一个最值得尝试的候选。最后一行由自己写，记录你接受或拒绝模型建议的理由。
+每周从 GitHub、比赛或实验室中轮换选一个场景，填下面五行。Week 17 从这些记录里各留一个最值得尝试的候选。最后一行由自己写，记录你接受或拒绝模型建议的理由。
 
 ~~~markdown
 方向与出处｜项目地址、赛题原文或实验室论文
@@ -70,15 +70,15 @@
 
 | 入口 | 具体用法 |
 |---|---|
-| [CS 自学指南](https://csdiy.wiki/) · [Stanford CS229](https://cs229.stanford.edu/index-sum22.html) | 查课程和前置关系。W01 查回归和泛化，用一个简单例子理解训练误差与测试误差。 |
-| [Stanford CS336](https://cs336.stanford.edu/) · [OSDI 2026](https://www.usenix.org/conference/osdi26/technical-sessions) | W05–06 按训练、系统、并行和评估挑章节。顺着一个模型请求追到存储或调度。 |
+| [CS 自学指南](https://csdiy.wiki/) · [Stanford CS229](https://cs229.stanford.edu/index-sum22.html) | 查课程和前置关系。Week 01 查回归和泛化，用一个简单例子理解训练误差与测试误差。 |
+| [Stanford CS336](https://cs336.stanford.edu/) · [OSDI 2026](https://www.usenix.org/conference/osdi26/technical-sessions) | Week 05–06 按训练、系统、并行和评估挑章节。顺着一个模型请求追到存储或调度。 |
 | [MLSys 2026，FlexiCache](https://proceedings.mlsys.org/paper_files/paper/2026/hash/94bcb01789fccf15afe2764d8fe0f40e-Abstract-Conference.html) · [CRAFT](https://proceedings.mlsys.org/paper_files/paper/2026/hash/3a7f9e485845dac27423375c934cb4db-Abstract-Conference.html) | 分别看 KV 缓存和 MoE 专家复制，提取节省的资源、额外开销和适用的工作负载。 |
-| [MIT 计算科学与工程](https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-summer-2020/pages/syllabus/) · [Physics-based Deep Learning](https://physicsbaseddeeplearning.org/intro.html) | W08–09 找有限差分、物理损失与可微仿真示例。看示例的输入、输出和曲线。 |
-| [PDEBench](https://arxiv.org/abs/2210.07182) · [2026 年关于 PDE 科学证据的预印本](https://arxiv.org/abs/2608.22504) | W09–10 选一个方程，区分预测误差小与足以支持物理结论分别需要哪些证据。预印本用作讨论材料。 |
-| [MIT 工程动力学](https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/) · [MIT 电路与电子学](https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/) | W12 查弹簧振动，W11 查 RC 暂态，把机械与电路的状态方程并排写。 |
-| [Modern Robotics](https://modernrobotics.northwestern.edu/nu-gm-book-resource/foundations-of-robot-motion/) · [MIT Underactuated Robotics](https://underactuated.mit.edu/pend.html) | W13 查自由度和构型空间，对照单摆理解动力学与反馈。 |
-| [RSS 2026 论文目录](https://roboticsconference.org/2026/program/papers/) · [视觉与触觉操作论文](https://roboticsproceedings.org/rss22/p005.html) | W13–14 选一篇操作论文，画出观测如何进入策略、策略如何连接底层控制，再看消融是否说明触觉的作用。 |
+| [MIT 计算科学与工程](https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-summer-2020/pages/syllabus/) · [Physics-based Deep Learning](https://physicsbaseddeeplearning.org/intro.html) | Week 08–09 找有限差分、物理损失与可微仿真示例。看示例的输入、输出和曲线。 |
+| [PDEBench](https://arxiv.org/abs/2210.07182) · [2026 年关于 PDE 科学证据的预印本](https://arxiv.org/abs/2608.22504) | Week 09–10 选一个方程，区分预测误差小与足以支持物理结论分别需要哪些证据。预印本用作讨论材料。 |
+| [MIT 工程动力学](https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/) · [MIT 电路与电子学](https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/) | Week 12 查弹簧振动，Week 11 查 RC 暂态，把机械与电路的状态方程并排写。 |
+| [Modern Robotics](https://modernrobotics.northwestern.edu/nu-gm-book-resource/foundations-of-robot-motion/) · [MIT Underactuated Robotics](https://underactuated.mit.edu/pend.html) | Week 13 查自由度和构型空间，对照单摆理解动力学与反馈。 |
+| [RSS 2026 论文目录](https://roboticsconference.org/2026/program/papers/) · [视觉与触觉操作论文](https://roboticsproceedings.org/rss22/p005.html) | Week 13–14 选一篇操作论文，画出观测如何进入策略、策略如何连接底层控制，再看消融是否说明触觉的作用。 |
 
-覆盖范围对照 [CS2023 的 17 个知识领域](https://csed.acm.org/knowledge-areas/)、[CE2016 计算机工程课程框架](https://acm.org/binaries/content/assets/education/ce2016-final-report.pdf)与 [NeurIPS 2026 征稿范围](https://neurips.cc/Conferences/2026/CallForPapers)。其中数学与算法可查 W08、W15，编程语言与系统基础查 W03，网络与分布式查 W04–06，图形学查 W07，专门平台查 W11–14、W16，数据与软件查 W16，安全、交互和社会影响查 W17。AI 贯穿各周。分类和用时均为本计划的安排。
+覆盖范围对照 [CS2023 的 17 个知识领域](https://csed.acm.org/knowledge-areas/)、[CE2016 计算机工程课程框架](https://acm.org/binaries/content/assets/education/ce2016-final-report.pdf)与 [NeurIPS 2026 征稿范围](https://neurips.cc/Conferences/2026/CallForPapers)。其中数学与算法可查 Week 08、Week 15，编程语言与系统基础查 Week 03，网络与分布式查 Week 04–06，图形学查 Week 07，专门平台查 Week 11–14、Week 16，数据与软件查 Week 16，安全、交互和社会影响查 Week 17。AI 贯穿各周。分类和用时均为本计划的安排。
 
 [64 个主题索引与备选实验](topics.md)供遇到难点时查阅。[小车仿真](../labs/README.md)是以后串联三个方向的一个可选例子。两份附录均不计入第一轮进度。
